@@ -13,3 +13,6 @@ One line per post: date | format | theme | headline | file
 2026-11-16 | Quick quiz (post) | blush, centred | What does LVR stand for? (Loan to Value Ratio) | posts/2026-11-16-quiz-lvr-t.png
 2026-11-18 | Cliffhanger (reel) | green + houses | Then the valuer comes in short. | posts/2026-11-18-valuer-short-h.mp4
 2026-11-20 | Your move (post) | mint + houses | One tired house. $350K. Your plan? | posts/2026-11-20-tired-house-350k-h.png
+2026-11-23 | Beat this (post) | navy | Turn one old house into four townhouses. | posts/2026-11-23-beat-four-townhouses-t.png
+2026-11-25 | Cliffhanger (reel) | sun + houses | Then the flood report lands. | posts/2026-11-25-flood-report-h.mp4
+2026-11-27 | This week in property (post) | green, centred + house | Rates are up to 4.85%. (RBA, 3 Nov 2026) | posts/2026-11-27-rates-485-h.png
