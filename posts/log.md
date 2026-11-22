@@ -16,3 +16,6 @@ One line per post: date | format | theme | headline | file
 2026-11-23 | Beat this (post) | navy | Turn one old house into four townhouses. | posts/2026-11-23-beat-four-townhouses-t.png
 2026-11-25 | Cliffhanger (reel) | sun + houses | Then the flood report lands. | posts/2026-11-25-flood-report-h.mp4
 2026-11-27 | This week in property (post) | green, centred + house | Rates are up to 4.85%. (RBA, 3 Nov 2026) | posts/2026-11-27-rates-485-h.png
+2026-11-30 | Your move (post) | blush + houses | $420K. Which one do you buy? | posts/2026-11-30-which-buy-420k-h.png
+2026-12-02 | Cliffhanger (reel) | navy + houses | Then the builder finds termites. | posts/2026-12-02-termites-h.mp4
+2026-12-04 | Myth or fact (post) | sun, centred | You need a 20% deposit to buy. (Myth) | posts/2026-12-04-deposit-myth-t.png
