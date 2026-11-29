@@ -19,3 +19,6 @@ One line per post: date | format | theme | headline | file
 2026-11-30 | Your move (post) | blush + houses | $420K. Which one do you buy? | posts/2026-11-30-which-buy-420k-h.png
 2026-12-02 | Cliffhanger (reel) | navy + houses | Then the builder finds termites. | posts/2026-12-02-termites-h.mp4
 2026-12-04 | Myth or fact (post) | sun, centred | You need a 20% deposit to buy. (Myth) | posts/2026-12-04-deposit-myth-t.png
+2026-12-07 | Beat this (post) | mint | Turn an empty block into a sold home. | posts/2026-12-07-block-to-sold-t.png
+2026-12-09 | Cliffhanger (reel) | green + houses | Then a buyer pulls out. | posts/2026-12-09-buyer-pulls-out-h.mp4
+2026-12-11 | Quick quiz (post) | blush, centred + house | What is equity? (Value minus what you owe) | posts/2026-12-11-quiz-equity-h.png
