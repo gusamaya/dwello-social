@@ -22,3 +22,6 @@ One line per post: date | format | theme | headline | file
 2026-12-07 | Beat this (post) | mint | Turn an empty block into a sold home. | posts/2026-12-07-block-to-sold-t.png
 2026-12-09 | Cliffhanger (reel) | green + houses | Then a buyer pulls out. | posts/2026-12-09-buyer-pulls-out-h.mp4
 2026-12-11 | Quick quiz (post) | blush, centred + house | What is equity? (Value minus what you owe) | posts/2026-12-11-quiz-equity-h.png
+2026-12-14 | Your move (post) | navy + houses | $180K spare. Where does it go? | posts/2026-12-14-spare-180k-h.png
+2026-12-16 | Cliffhanger (reel) | sun + houses | Then rates jump. | posts/2026-12-16-rates-jump-h.mp4
+2026-12-18 | Myth or fact (post) | green, centred | You can subdivide any block you own. (Myth) | posts/2026-12-18-subdivide-myth-t.png
