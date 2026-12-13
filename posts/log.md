@@ -25,3 +25,6 @@ One line per post: date | format | theme | headline | file
 2026-12-14 | Your move (post) | navy + houses | $180K spare. Where does it go? | posts/2026-12-14-spare-180k-h.png
 2026-12-16 | Cliffhanger (reel) | sun + houses | Then rates jump. | posts/2026-12-16-rates-jump-h.mp4
 2026-12-18 | Myth or fact (post) | green, centred | You can subdivide any block you own. (Myth) | posts/2026-12-18-subdivide-myth-t.png
+2026-12-21 | Beat this (post) | blush | Grow one house into three. | posts/2026-12-21-beat-one-to-three-t.png
+2026-12-23 | Cliffhanger (reel) | navy + houses | Then the bank says no. | posts/2026-12-23-bank-says-no-h.mp4
+2026-12-25 | Quick quiz (post) | mint, centred + house | What happens at settlement? (You pay up and get the keys) | posts/2026-12-25-quiz-settlement-h.png
