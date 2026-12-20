@@ -28,3 +28,6 @@ One line per post: date | format | theme | headline | file
 2026-12-21 | Beat this (post) | blush | Grow one house into three. | posts/2026-12-21-beat-one-to-three-t.png
 2026-12-23 | Cliffhanger (reel) | navy + houses | Then the bank says no. | posts/2026-12-23-bank-says-no-h.mp4
 2026-12-25 | Quick quiz (post) | mint, centred + house | What happens at settlement? (You pay up and get the keys) | posts/2026-12-25-quiz-settlement-h.png
+2026-12-28 | Your move (post) | green | New year. $300K. First move? | posts/2026-12-28-first-move-300k.png
+2026-12-30 | Cliffhanger (reel) | sun + houses | Then the costs blow out. | posts/2026-12-30-costs-blow-out-h.mp4
+2027-01-01 | Myth or fact (post) | navy, centred + house | Buildings lose value. Land grows. (Fact) | posts/2027-01-01-land-fact-h.png
