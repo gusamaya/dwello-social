@@ -31,3 +31,6 @@ One line per post: date | format | theme | headline | file
 2026-12-28 | Your move (post) | green | New year. $300K. First move? | posts/2026-12-28-first-move-300k.png
 2026-12-30 | Cliffhanger (reel) | sun + houses | Then the costs blow out. | posts/2026-12-30-costs-blow-out-h.mp4
 2027-01-01 | Myth or fact (post) | navy, centred + house | Buildings lose value. Land grows. (Fact) | posts/2027-01-01-land-fact-h.png
+2027-01-04 | Beat this (post) | blush | From fixer-upper to developer. | posts/2027-01-04-fixer-to-developer.png
+2027-01-06 | Cliffhanger (reel) | green + houses | Then they find asbestos. | posts/2027-01-06-asbestos-h.mp4
+2027-01-08 | Quick quiz (post) | mint, centred + house | What's the rental yield? (About 5.2%) | posts/2027-01-08-quiz-yield-h.png
